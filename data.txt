@@ -1,0 +1,5 @@
+hello world!
+this is AWS,Amazon Web Services (AWS) is a cloud computing platform provided by Amazon.
+It offers services like EC2 for servers and RDS for databases.
+AWS helps developers build and deploy applications easily.
+It is scalable, secure, and widely used in the industry.
